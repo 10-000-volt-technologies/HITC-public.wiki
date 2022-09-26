@@ -48,7 +48,7 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 - User profile page redesigned
 - Group profile page redesigned
 
-### HITC Live Chat
+### Live Chat
 
 - Added real-time text chat 'HITC Chat', either privately within your own groups or publicly across the entire HITC community. Click the "HITC Chat" button in the bottom-left of the page.
 -- Disabled for the communicator and decision log viewer.
