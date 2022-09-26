@@ -33,7 +33,15 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 - Communicator questions can now be hidden. Clicking the Eye icon will show them again or browser refresh.
 - Improved communicator responses now starts smaller and window is now resizeable and draggable
 
+### Media Library
+
+- Added public media new feature. You can flag video/audio/images to be publically available to the HITC community.
+
 ### HITC Live Chat
 
 - Added real-time text chat 'HITC Chat', either privately within your own groups or publicly across the entire HITC community. Click the "HITC Chat" button in the bottom-left of the page.
 -- Disabled for the communicator and decision log viewer.
+
+### Bug Fixes
+
+- Timeline run mode clocks now display a shorter date format.
