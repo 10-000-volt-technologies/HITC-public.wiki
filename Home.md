@@ -1,1 +1,2 @@
-Welcome to the HITC-public wiki!
+Welcome to the HITC-public wiki.
+
