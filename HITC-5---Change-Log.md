@@ -46,3 +46,4 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 ### Bug Fixes
 
 - Timeline run mode clocks now display a shorter date format.
+- Timeline run mode layout would break sometimes if when the right menu bar displayed.
