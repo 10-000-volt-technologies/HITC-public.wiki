@@ -1,14 +1,18 @@
-HITC 5 - Change log
+# HITC 5 - Change log
 
-System Changes
+> System Changes
 
-- HITC Local system now requires SSL.
-- HITC Local can now use DNS or proxy.
-- Security modules installed.
+> - HITC Local system now requires SSL.
+> - HITC Local can now use DNS or proxy.
+> - OS Harderning.
+> - Various security modules installed.
 
-Backend
 
-- Hydra Presence. Remotely facilitate an HITC exercise with delegates in geographically different locations. For more details, please email gwilliams@10kv.com
+## HITC - Backend system
+
+###  **Hydra Presence**
+
+ Remotely facilitate an HITC exercise with delegates in geographically different locations. For more details, please email gwilliams@10kv.com
 
 - 10kv Debriefing integration.  For more details, please email gwilliams@10kv.com
 
