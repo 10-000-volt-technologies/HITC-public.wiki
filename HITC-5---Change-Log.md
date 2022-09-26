@@ -37,7 +37,7 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 - Added public media.
 - You can flag video/audio/images to be publically available to the HITC community.
-- Public media browser.
+- Download image button added.
 
 ### Profile Pages
 
