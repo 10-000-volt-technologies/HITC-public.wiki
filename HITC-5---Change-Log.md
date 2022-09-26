@@ -28,12 +28,10 @@ This replaces the old landing page of previous versions. (Old landing page still
 
 ### Communicator
 
-- Communicator and Decision Log viewer now remember which syndicates you had displayed past a browser refresh.
+- Communicator  which syndicates you had displayed past a browser refresh.
 - Communicator questions can be filtered by search keywords.
 - Communicator questions can now be hidden. Clicking the Eye icon will show them again or browser refresh.
-- Improved communicator responses now starts smaller and window is now : 	
-	- Resizeable
-	- Draggable
+- Improved communicator responses now starts smaller and window is now resizeable and draggable
 
 ### HITC Live Chat
 
