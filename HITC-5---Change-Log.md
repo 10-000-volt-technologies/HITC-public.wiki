@@ -28,7 +28,7 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 ### Communicator
 
-- Communicator  which syndicates you had displayed past a browser refresh.
+- Communicator now rememebers which syndicates you have filtered.
 - Communicator questions can be filtered by search keywords.
 - Communicator questions can now be hidden. Clicking the Eye icon will show them again or browser refresh.
 - Improved communicator responses now starts smaller and window is now resizeable and draggable
