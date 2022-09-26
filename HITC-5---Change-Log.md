@@ -42,6 +42,7 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 ### Profile Pages
 
 - Exercises profile has been redesigned.
+-- Public exercise page added to replace exercise not authorised page.
 - User profile page redesigned
 - Group profile page redesigned
 
