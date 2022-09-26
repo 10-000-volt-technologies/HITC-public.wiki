@@ -24,7 +24,6 @@ This replaces the old landing page of previous versions. (Old landing page still
 - User activity feed. See user activity for the past two weeks across the entire HITC community.
 - Quick search bar. Search for exercises, groups and users across the entire HITC community
 - Exercise delivery logs. View in chronological order all previous exercise deliveries by your registered groups.
-- Profile pages. Exercise, group and users profiles have been redesigned. 
 - Charts. Added various charts to track group, file size and exercise activity.
 
 ### Communicator
@@ -32,6 +31,11 @@ This replaces the old landing page of previous versions. (Old landing page still
 - Communicator and Decision Log viewer now remember which syndicates you had displayed past a browser refresh.
 - Communicator questions can be filtered by search keywords.
 - Communicator questions can now be hidden. Clicking the Eye icon will show them again or browser refresh.
-- Improved communicator responses, the window is now : 	
+- Improved communicator responses now starts smaller and window is now : 	
 	- Resizeable
 	- Draggable
+
+### HITC Live Chat
+
+- Added real-time text chat 'HITC Chat', either privately within your own groups or publicly across the entire HITC community. Click the "HITC Chat" button in the bottom-left of the page.
+-- Disabled for the communicator and decision log viewer.
