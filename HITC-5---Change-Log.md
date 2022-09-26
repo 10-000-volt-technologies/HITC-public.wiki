@@ -1,6 +1,6 @@
 # HITC 5 - Change log
 
-Local System Changes
+## Local System Changes
 
   ` - HITC Local system now requires SSL.`  
   ` - HITC Local can now use DNS or proxy as connection methods.`  
