@@ -19,7 +19,7 @@ Remotely facilitate any HITC exercise with delegates in geographically different
   For more details, please email gwilliams@10kv.com
 
 ### User Dashboard
-_This replaces the old landing page of previous versions. (Old landing page still available as a link on the dashboard)   _
+_This replaces the old landing page of previous versions. (Old landing page still available as a link on the dashboard)_   
 
 - User activity feed. See user activity for the past two weeks across the entire HITC community.
 - Quick search bar. Search for exercises, groups and users across the entire HITC community
