@@ -16,7 +16,7 @@ Remotely facilitate any HITC exercise with delegates in geographically different
 
 ### **10kv Debriefing integration**.
 
-  For more details, please email gwilliams@10kv.com
+10kv is a method for running debriefings while avoiding the usual pitfalls. Anonymous input allows people to share ideas without fear of repercussions or rank issues. For more details, please email gwilliams@10kv.com
 
 ### User Dashboard
 _This replaces the old landing page of previous versions. (Old landing page still available as a link on the dashboard)_   
