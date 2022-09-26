@@ -67,13 +67,20 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 ## HITC - Frontend
 
-- Collaborative decision logs. This allows syndicate members to create a log together as a group. (Online only)
-- Document unread total notification added to the main navigation bar.
-- Communcatior unread questions and answers total notification added to the main navigation bar.
-- Media alias title for fired injects resized to be smaller.
-- Document folder names are now hidden while the folder remains empty.
+### Descision Logs
 
+- Collaborative decision logs. This allows syndicate members to create a log together as a group. (Online only)
+
+### Communicator 
+
+- Communcatior unread questions and answers total notification added to the main navigation bar.
+
+### Documents
+
+- Document unread total notification added to the main navigation bar.
+- Document folder names are hidden until the first document for that folder is fired.
 
 ### Bug fixes
 
 - Notifications were sometimes hidden behind full screen media
+- Media alias title for fired injects resized to be smaller.
