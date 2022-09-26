@@ -36,7 +36,8 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 ### Media Library
 
 - Added public media.
-- You can flag video/audio/images to be publically available to the HITC community. You can copy any publically available media to 
+- You can flag video/audio/images to be publically available to the HITC community.
+- Public media browser.
 
 ### HITC Live Chat
 
