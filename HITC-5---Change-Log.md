@@ -51,7 +51,26 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 - Added real-time text chat 'HITC Chat', either privately within your own groups or publicly across the entire HITC community. Click the "HITC Chat" button in the bottom-left of the page.
 -- Disabled for the communicator and decision log viewer.
 
+## Misc
+
+- Global statistics page added
+- Average decision log word count statistics added.
+- Support widget added.
+
 ### Bug Fixes
 
 - Timeline run mode clocks now display a shorter date format.
 - Timeline run mode layout would break sometimes if when the right menu bar displayed.
+
+## HITC - Frontend
+
+- Collaborative decision logs. This allows syndicate members to create a log together as a group. (Online only)
+- Document unread total notification added to the main navigation bar.
+- Communcatior unread questions and answers total notification added to the main navigation bar.
+- Media alias title for fired injects resized to be smaller.
+- Document folder names are now hidden while the folder remains empty.
+
+
+### Bug fixes
+
+- Notifications were sometimes hidden behind full screen media
