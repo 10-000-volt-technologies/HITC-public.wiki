@@ -44,7 +44,7 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 ### Manage Devices
 
-- Added functionality to display feedback per device when playing and audio/clip. 
+- Added functionality to display feedback per device when playing and audio/video clip. 
 
 ### Profile Pages
 
