@@ -41,6 +41,11 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 - You can flag video/audio/images to be publically available to the HITC community.
 - Download image button added.
 
+
+### Manage Devices
+
+- Added functionality to display feedback per device when playing and audio/clip. 
+
 ### Profile Pages
 
 - Exercises profile has been redesigned.
