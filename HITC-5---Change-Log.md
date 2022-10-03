@@ -144,7 +144,13 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 - Document folder names are hidden until the first document for that folder is fired.
 
+### Bug fixes
 
+
+
+- Notifications were sometimes hidden behind full screen media
+
+- Media alias title for fired injects resized to be smaller.
 ## Local System Server Changes
 
 
@@ -159,11 +165,5 @@ _This replaces the old landing page of previous versions. (Old landing page stil
  ` - Hydra Mobile CCTV transcoding enabled.`
 
 
-### Bug fixes
 
-
-
-- Notifications were sometimes hidden behind full screen media
-
-- Media alias title for fired injects resized to be smaller.
 
