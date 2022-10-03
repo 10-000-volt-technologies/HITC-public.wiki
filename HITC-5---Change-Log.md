@@ -1,19 +1,3 @@
-## Local System Changes
-
-
-
- ` - HITC Local system now requires SSL.`  
-
- ` - HITC Local can now use DNS or proxy as connection methods.`  
-
- ` - OS Harderning.`  
-
- ` - Various security modules installed.`  
-
- ` - Hydra Mobile CCTV installed.`
-
-
-
 ## HITC - Backend system
 
 
@@ -160,6 +144,19 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 - Document folder names are hidden until the first document for that folder is fired.
 
+
+## Local System Server Changes
+
+
+ ` - HITC Local system now requires SSL.`  
+
+ ` - HITC Local can now use DNS or proxy as connection methods.`  
+
+ ` - New OS with Harderning.`  
+
+ ` - Various web and server security modules installed.`  
+
+ ` - Hydra Mobile CCTV transcoding enabled.`
 
 
 ### Bug fixes
