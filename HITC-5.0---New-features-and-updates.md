@@ -14,7 +14,7 @@ Remotely facilitate any HITC exercise with delegates in geographically different
 
 
 
-10kv integration with HITC 5. 10kv is a method for running debriefings while avoiding the usual pitfalls. Anonymous input allows people to share ideas without fear of repercussions or rank issues. For more details, please, email gwilliams@10kv.com
+10kv integration with HITC 5. 10kv is a method for running debriefings while avoiding the usual pitfalls. Anonymous input allows people to share ideas without fear of repercussions or rank issues. For more details, email gwilliams@10kv.com
 
 
 
