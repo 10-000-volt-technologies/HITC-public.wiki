@@ -77,7 +77,7 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 
 - Added public media. You can flag video/audio/images to be publically available to the HITC community.
-
+- Added media import. Import a publicly available media item to your exercise.
 - Download image button added.
 
 
