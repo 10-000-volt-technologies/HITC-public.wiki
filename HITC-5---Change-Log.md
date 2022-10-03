@@ -46,9 +46,9 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 - User activity feed. See user activity for the past two weeks across the entire HITC community.
 
-- Quick search bar. Search for exercises, groups and users across the entire HITC community
+- Quick search bar. Search for exercises, groups and users with a instant multisearch tool.
 
-- Exercise delivery logs. View in chronological order all previous exercise deliveries by your registered groups.
+- Exercise delivery logs. View in chronological order all previous exercise deliveries across all exercises owned by your registered groups.
 
 - Charts. Added various charts to track group, file size and exercise activity.
 
