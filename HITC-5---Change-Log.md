@@ -98,7 +98,7 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 - Exercises profile has been redesigned.
 
--- Public exercise page added to replace exercise not authorized page.
+- Public exercise page added to replace exercise not authorized page.
 
 - User profile page redesigned
 
@@ -119,7 +119,6 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 ### Misc
 
 
-
 - Global statistics page added
 
 - Average decision log word count statistics added.
@@ -127,10 +126,7 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 - Support widget added.
 
 
-
 ### Bug Fixes
-
-
 
 - Timeline run mode clocks now display a shorter date format.
 
