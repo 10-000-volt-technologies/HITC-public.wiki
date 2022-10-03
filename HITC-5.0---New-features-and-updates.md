@@ -124,7 +124,7 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 
 
-- Collaborative decision logs. This allows syndicate members to create a log together as a group. (Online only)
+- Collaborative decision logs. This mode allows syndicate members to create a log together as a group. (Online only)
 
 
 
