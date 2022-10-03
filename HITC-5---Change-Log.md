@@ -1,7 +1,3 @@
-# HITC 5 - Change log
-
-
-
 ## Local System Changes
 
 
