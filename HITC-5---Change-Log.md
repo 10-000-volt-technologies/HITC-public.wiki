@@ -14,7 +14,7 @@ Remotely facilitate any HITC exercise with delegates in geographically different
 
 
 
-10kv intergation with HITC 5. 10kv is a method for running debriefings while avoiding the usual pitfalls. Anonymous input allows people to share ideas without fear of repercussions or rank issues. For more details, please, email gwilliams@10kv.com
+10kv integration with HITC 5. 10kv is a method for running debriefings while avoiding the usual pitfalls. Anonymous input allows people to share ideas without fear of repercussions or rank issues. For more details, please, email gwilliams@10kv.com
 
 
 
@@ -30,7 +30,7 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 - User activity feed. See user activity for the past two weeks across the entire HITC community.
 
-- Quick search bar. Search for exercises, groups and users with a instant multisearch tool.
+- Quick search bar. Search for exercises, groups and users with an instant multi-search tool.
 
 - Exercise delivery logs. View in chronological order all previous exercise deliveries across all exercises owned by your registered groups.
 
@@ -48,7 +48,7 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 - Communicator questions can now be hidden. Clicking the Eye icon will show them again or browser refresh.
 
-- Improved communicator responses now starts smaller and window is now resizable and draggable.
+- Improved communicator responses now start smaller and window is now resizable and draggable.
 
 
 
@@ -96,7 +96,7 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 
 
-### Misc
+### Misc.
 
 
 - Global statistics page added
@@ -120,7 +120,7 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 
 
-### Descision Logs
+### Decision Logs
 
 
 
@@ -154,13 +154,13 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 ## Local System Server Changes
 
 
- ` - HITC Local system now requires HTTPS on all connections.`  
+ ` - HITC Local system now requires HTTPS on all connections. `  
 
- ` - Websocket message server upgraded.`
+ ` - Web socket message server upgraded.`
 
  ` - HITC Local can now use DNS or proxy as connection methods.`  
 
- ` - New OS with Harderning.`  
+ ` - New OS with Hardening.`  
 
  ` - Various web and server security modules installed.`  
 
