@@ -154,7 +154,9 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 ## Local System Server Changes
 
 
- ` - HITC Local system now requires SSL.`  
+ ` - HITC Local system now requires HTTPS on all connections.`  
+
+ ` - Socket server upgraded.
 
  ` - HITC Local can now use DNS or proxy as connection methods.`  
 
