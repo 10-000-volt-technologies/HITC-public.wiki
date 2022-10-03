@@ -62,7 +62,7 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 
 
-- Communicator now remembers which syndicates you have filtered.
+- Communicator now remembers which syndicates you have filtered past a browser refresh.
 
 - Communicator questions can be filtered by search keywords.
 
