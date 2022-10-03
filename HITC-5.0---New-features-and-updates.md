@@ -24,7 +24,7 @@ Remotely facilitate any HITC exercise with delegates in geographically different
 
 ### User Dashboard
 
-_This replaces the old landing page of previous versions. (Old landing page still available as a link on the dashboard)_  
+_This replaces the old landing page of previous versions. (Old landing page still available as a link on the dashboard called 'Explore Exercies')_  
 
 
 
