@@ -70,7 +70,7 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 - Widget displays delegates current status. i.e. Playing a video... These statuses report in real time.
 
-
+- Switched response time and syndicate clock to give the clock more space.
 
 ### Profile Pages
 
