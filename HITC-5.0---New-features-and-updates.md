@@ -146,11 +146,12 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 ### Bug fixes
 
-
-
 - Notifications were sometimes hidden behind full screen media
 
 - Media alias title for fired injects resized to be smaller.
+
+- Notifications stay on the page for longer.
+
 ## Local System Server Changes
 
 
