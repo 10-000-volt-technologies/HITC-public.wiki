@@ -118,6 +118,7 @@ _This replaces the old landing page of previous versions. (Old landing page stil
 
 ## HITC - Frontend
 
+The frontend client is now fully responsive. This means it is able to display correctly on a phone or smaller than ipad screen.
 
 
 ### Decision Logs
